@@ -69,15 +69,15 @@ By default, every client requests traffic through the central Community Proxy, r
 
 ### Option A: Windows Release (Ready to Use)
 
-1. Download the latest ZIP from [GitHub Releases](https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA/releases).
+1. Download the latest ZIP from [GitHub Releases](https://github.com/PhW3130/MSFS-Live-Traffic-Utility/releases).
 2. Extract the archive to a writable folder.
 3. Start `MSFS Live Traffic Utility.exe`. The release uses the Community Proxy by default; no network setup is needed.
 
 ### Option B: Run from Source
 
 ```bash
-git clone https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA.git
-cd MSFS-Live-Traffic-Utility-PUBLIC-BETA
+git clone https://github.com/PhW3130/MSFS-Live-Traffic-Utility.git
+cd MSFS-Live-Traffic-Utility
 python -m pip install -r requirements.txt
 python main.py
 ```
@@ -188,4 +188,4 @@ Copyright (C) 2026 PhW3130. Project-authored code may be used, modified, and red
 
 ## Contributing
 
-The project is actively developed and remains experimental, especially its AI-traffic injection and model matching. Contributions, bug reports, aircraft-mapping updates, release testing, and feature suggestions are welcome. Please open an issue or pull request in the [GitHub repository](https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA). See the [publishing checklist](docs/PUBLISHING-CHECKLIST.md) before redistributing the packaged application; rights for all bundled third-party material must be documented.
+The project is actively developed and remains experimental, especially its AI-traffic injection and model matching. Contributions, bug reports, aircraft-mapping updates, release testing, and feature suggestions are welcome. Please open an issue or pull request in the [GitHub repository](https://github.com/PhW3130/MSFS-Live-Traffic-Utility). See the [publishing checklist](docs/PUBLISHING-CHECKLIST.md) before redistributing the packaged application; rights for all bundled third-party material must be documented.
