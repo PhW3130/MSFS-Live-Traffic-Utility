@@ -6,7 +6,6 @@
 
 **Sprachen und Dokumentation:** [English](README.md) · [Vollständige Projektdokumentation (PDF)](Dokumentation/Projekt-Dokumentation.pdf)
 
-> **Öffentliche Beta.** Verhalten, Datenquellen und Oberfläche können sich noch ändern. Bekannte Grenzen und Fehlersuche stehen in der [Beta-Anleitung](BETA_Anleitung.txt).
 
 Eine Echtzeitkarte für ADS-B-Verkehr mit optionaler KI-Verkehrsinjektion in Microsoft Flight Simulator über SimConnect. Fertig konfigurierte Clients verwenden standardmäßig den zentralen Community-Proxy mit automatischem Peer-Mesh-Failover. Endanwender müssen keinen eigenen Proxy einrichten.
 
