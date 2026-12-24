@@ -70,15 +70,15 @@ Für die fertig gepackte Anwendung ist **Windows 10/11** erforderlich. Der Karte
 
 ### Option A: Windows-Release (sofort einsatzbereit)
 
-1. Das aktuelle ZIP von [GitHub Releases](https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA/releases) herunterladen.
+1. Das aktuelle ZIP von [GitHub Releases](https://github.com/PhW3130/MSFS-Live-Traffic-Utility/releases) herunterladen.
 2. Das Archiv in einen beschreibbaren Ordner entpacken.
 3. `MSFS Live Traffic Utility.exe` starten. Das Release verwendet standardmäßig den Community-Proxy; eine Netzwerkkonfiguration ist nicht nötig.
 
 ### Option B: Aus dem Quellcode starten
 
 ```bash
-git clone https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA.git
-cd MSFS-Live-Traffic-Utility-PUBLIC-BETA
+git clone https://github.com/PhW3130/MSFS-Live-Traffic-Utility.git
+cd MSFS-Live-Traffic-Utility
 python -m pip install -r requirements.txt
 python main.py
 ```
@@ -189,4 +189,4 @@ Copyright (C) 2026 PhW3130. Projektcode darf unter der **GNU Affero General Publ
 
 ## Mitwirken
 
-Das Projekt wird aktiv entwickelt und bleibt experimentell, insbesondere KI-Verkehrsinjektion und Flugzeugmodell-Zuordnung. Beiträge, Fehlerberichte, Aktualisierungen der Flugzeugzuordnungen, Release-Tests und Funktionsvorschläge sind willkommen. Bitte Issues oder Pull Requests im [GitHub-Repository](https://github.com/PhW3130/MSFS-Live-Traffic-Utility-PUBLIC-BETA) öffnen. Vor einer Weitergabe des Pakets die [Veröffentlichungs-Checkliste](docs/PUBLISHING-CHECKLIST.md) prüfen und die Rechte für alle gebündelten Drittanbieter-Materialien dokumentieren.
+Das Projekt wird aktiv entwickelt und bleibt experimentell, insbesondere KI-Verkehrsinjektion und Flugzeugmodell-Zuordnung. Beiträge, Fehlerberichte, Aktualisierungen der Flugzeugzuordnungen, Release-Tests und Funktionsvorschläge sind willkommen. Bitte Issues oder Pull Requests im [GitHub-Repository](https://github.com/PhW3130/MSFS-Live-Traffic-Utility) öffnen. Vor einer Weitergabe des Pakets die [Veröffentlichungs-Checkliste](docs/PUBLISHING-CHECKLIST.md) prüfen und die Rechte für alle gebündelten Drittanbieter-Materialien dokumentieren.
