@@ -2,8 +2,6 @@
 
 **Documentation:** [Deutsch](readme.de.md) · [Complete project documentation (PDF)](Dokumentation/Projekt-Dokumentation.pdf)
 
-> **Public Beta.** Behavior, data sources, and the interface may still change. Known limitations and troubleshooting are covered in the [beta guide](BETA_Anleitung.txt) (German).
-
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/GUI-PySide6-green)](https://doc.qt.io/qtforpython-6/)
 [![AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-orange)](LICENSE)
